@@ -6,4 +6,4 @@
 * http://www.instructables.com/id/Quick-Start-to-Nodemcu-ESP8266-on-Arduino-IDE/step3/Upload-DS18b20-Temperature-Sensor-Data-to-Thingspe/
 * https://github.com/iobridge/ThingSpeak-Arduino-Examples
 
-*https://github.com/esp8266/Arduino
+* https://github.com/esp8266/Arduino
