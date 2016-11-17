@@ -2,7 +2,7 @@
 
 Se trata de un taller donde se aprenderá a desarrollar aplicaciones de Internet of Things (IoT) con el modulo ESP8266 programado a traves de el entorno ArduinoIDE. 
 
-[INTRODUCIR FOTO DE PLANTA TWITTERA]
+![Planta Twittera](https://github.com/jaimelaborda/Planta-Twittera/blob/master/doc/planta_twittera3.jpg)
 
 En primer lugar se hace una introducción al concepto de *Internet of Things (IoT)* y a al micro-controlador con conexión WiFi integrada **ESP8266**, para posteriormente, mediante varios ejemplos, conocer que es lo que se puede hacer y como. Dichos ejemplos dan un enfoque práctico del gran potencial que tiene dicho chip y de la gran cantidad de proyectos interesantes que se pueden desarrollar con el.
 
