@@ -8,4 +8,4 @@
 
 * https://github.com/esp8266/Arduino
 
-*http://learn.acrobotic.com/tutorials/post/esp8266-getting-started
+* http://learn.acrobotic.com/tutorials/post/esp8266-getting-started
