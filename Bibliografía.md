@@ -9,3 +9,5 @@
 * https://github.com/esp8266/Arduino
 
 * http://learn.acrobotic.com/tutorials/post/esp8266-getting-started
+
+* http://esp8266.github.io/Arduino/versions/2.3.0/doc/libraries.html
